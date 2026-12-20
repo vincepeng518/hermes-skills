@@ -5,7 +5,7 @@
 ## 使用方式
 
 - **支援 Agent Skills 的工具**：將整個 `knowledge-storyteller` 資料夾放至該工具所支援的技能目錄，或透過其技能安裝介面匯入。具體位置依工具版本及設定而異。
-- **Gemini 網頁版 Gem**：建立新的 Gem，名稱使用「知識說書人」，複製 [SKILL.md](SKILL.md) 中 YAML frontmatter 下方的正文到自訂指令。
+- **Gemini Skills（技能）**：開啟 [Gemini 網頁版](https://gemini.google.com/)，在側邊欄的自訂設定中進入技能頁，選擇建立技能與上傳，直接匯入完整的 [SKILL.md](SKILL.md)。也可以手動建立技能，將 YAML frontmatter 下方的正文貼入指令欄。儲存後在對話輸入 `/` 或 `@` 選擇技能（依介面版本而異）。參考 [Gemini 官方技能說明](https://support.google.com/gemini/answer/17094296)。
 - **Hermes 或其他 Agent**：確認支援 Agent Skills 格式後匯入。若只支援一般提示詞，也可以使用正文。
 
 提供文字、教材照片或 PDF，並輸入「帶我學這份教材」、「考我」或「抱佛腳」。AI 會每輪講一至兩個重點，出一題後等待回答。
