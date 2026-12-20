@@ -17,7 +17,7 @@ cp -r hermes-skills/skills/knowledge-storyteller ~/.hermes/skills/productivity/
 ## 不用 agent 的用法
 把 `skills/exam-formula-cheatsheet/templates/prompt.md` 整份貼給任何 AI，最後貼上題目即可。
 
-知識說書人可將 `skills/knowledge-storyteller/SKILL.md` 的 YAML frontmatter 下方正文貼入 Gemini Gem 或一般 AI 對話。
+知識說書人可在 Gemini 網頁版的技能頁直接上傳 [SKILL.md](skills/knowledge-storyteller/SKILL.md)，或將 YAML frontmatter 下方正文貼入一般 AI 對話。詳見 [Gemini 官方技能說明](https://support.google.com/gemini/answer/17094296)。
 
 ## 腳本
 ```
