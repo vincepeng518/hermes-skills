@@ -5,15 +5,19 @@ Hermes Agent / Claude 相容格式的公開 skills。
 | Skill | 用途 |
 |---|---|
 | [exam-formula-cheatsheet](skills/exam-formula-cheatsheet) | 把一章習題整理成「題型＋公式＋照抄步驟」的考試速查，純文字數學，不用 LaTeX |
+| [knowledge-storyteller](skills/knowledge-storyteller) | 故事化記憶、互動問答、間隔複習與考前衝刺 |
 
 ## 安裝（Hermes）
 ```
 git clone https://github.com/vincepeng518/hermes-skills
 cp -r hermes-skills/skills/exam-formula-cheatsheet ~/.hermes/skills/productivity/
+cp -r hermes-skills/skills/knowledge-storyteller ~/.hermes/skills/productivity/
 ```
 
 ## 不用 agent 的用法
 把 `skills/exam-formula-cheatsheet/templates/prompt.md` 整份貼給任何 AI，最後貼上題目即可。
+
+知識說書人可將 `skills/knowledge-storyteller/SKILL.md` 的 YAML frontmatter 下方正文貼入 Gemini Gem 或一般 AI 對話。
 
 ## 腳本
 ```
